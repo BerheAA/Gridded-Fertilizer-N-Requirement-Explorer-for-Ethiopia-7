@@ -1,0 +1,10 @@
+Crop ,Rainfall season,Amount (mm),Nitrogen (kg/ha),Yield (kg/ha)
+Wheat & barley,Low,less than  600 mm,30 to 40,500 to 1000
+Wheat & barley,Moderae,601 mm - 800 mm,50 to 80,1000 - 2500
+Wheat & barley,High,above 801 mm,90 to 160,above 2500
+Maize,Low,less than  600 mm,30 to 40,500 to 1000
+Maize,Moderae,601 mm - 800 mm,50 to 80,3500 to 4500
+Maize,High,above 801 mm,90 to 160,4500 to 9000
+Sorghum,Low,less than  600 mm,30 to 40,500 to 2000
+Sorghum,Moderae,601 mm - 800 mm,50 to 80,3000 to 5000
+Sorghum,High,above 801 mm,90 to 120,5000 to 6000
